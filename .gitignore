@@ -1,0 +1,5 @@
+photo-selection/slot-fit/detect
+photo-selection/slot-fit/.cache/
+__pycache__/
+.DS_Store
+node_modules/
